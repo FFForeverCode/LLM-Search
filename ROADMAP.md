@@ -1,8 +1,34 @@
 # AI Technical Research Roadmap
 
-This roadmap is an initial learning sequence, not a rigid schedule. Each weekly topic may be adjusted when a significant paper, release, or engineering development makes another topic more valuable.
+This roadmap coordinates two independent knowledge-building pipelines:
 
-## Initial 12-week sequence
+- **Daily AI technology briefings** capture current developments and maintain a dated technical intelligence archive.
+- **Weekly deep-dive research** studies one foundational or emerging topic in depth and builds durable technical understanding.
+
+They are complementary, not interchangeable. Daily reports belong only in `daily-reports/`; weekly deep dives belong only in `weekly-reports/`.
+
+## Daily briefing pipeline
+
+- Cadence: daily.
+- Archive: `daily-reports/YYYY/MM/YYYY-MM-DD.md`.
+- Scope: important model and platform releases, Agent research, AI infrastructure, AI coding, papers, open-source projects, standards, and industry developments.
+- Method: prioritize the previous 24 hours; extend to seven days only when needed and state the coverage window.
+- Output: concise signal overview plus selected technical explanations, original sources, verification notes, and actionable learning recommendations.
+- History: preserve prior daily reports. If a report for the same local date already exists, append a clearly timestamped update or create a non-conflicting supplement; never silently overwrite it.
+
+See [daily-reports/README.md](daily-reports/README.md).
+
+## Weekly deep-dive pipeline
+
+- Cadence: weekly.
+- Archive: `weekly-reports/YYYY/week-NN-topic.md`.
+- Scope: one central research question per report, moving from theory to papers, source code, architecture, implementation, and production engineering.
+- Method: select topics in prerequisite order, avoid repetition, and adapt the sequence when important research or releases justify it.
+- Output: systematic technical report, source-backed implementation analysis, hands-on work where feasible, and clearly labeled experiment status.
+
+See [weekly-reports/README.md](weekly-reports/README.md).
+
+## Initial 12-week deep-dive sequence
 
 | Week | Topic | Focus | Status |
 |---|---|---|---|
@@ -30,9 +56,11 @@ This roadmap is an initial learning sequence, not a rigid schedule. Each weekly 
 
 ## Progress log
 
+Update this table only when a weekly deep-dive report is actually completed and archived. Daily briefings are tracked by their dated files under `daily-reports/` and should not be mixed into this sequence.
+
 | Date | Topic | Report | Implementation | Notes |
 |---|---|---|---|---|
-| — | — | — | — | Research not started |
+| — | — | — | — | Weekly deep-dive research not started |
 
 ## Selection policy
 
@@ -40,3 +68,4 @@ This roadmap is an initial learning sequence, not a rigid schedule. Each weekly 
 2. Avoid repeating a recently covered topic unless the new work is clearly an advanced follow-up.
 3. Keep one central research question per weekly report.
 4. Link prerequisite and follow-up topics to build a coherent knowledge graph.
+5. Use daily briefings to discover candidates for future deep dives, but do not automatically turn every news item into a weekly topic.
